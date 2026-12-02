@@ -1,0 +1,6 @@
+{
+  "name": "Grand Tier — XXL Radial Word Puzzle",
+  "description": "A multi-tiered radial cake-segment word puzzle that scales from 4 simple clues to 64 cryptic challenges across five concentric tiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
